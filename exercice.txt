@@ -1,0 +1,22 @@
+You are building a dynamic travel brochure for a space tourism company. 
+You need to use JSX to display a list of available planets, 
+apply specific styles based on their environment, 
+and handle a "Flash Sale" banner.
+
+-Use a variable to display the agencyName and the currentDate.
+-You are given an array of planet objects. Use .map() to render a "Planet Card" 
+for each one.
+const planets = [
+  { id: 1, name: "Mars", type: "Rocky", price: 2500, inhabited: false, img: },
+  { id: 2, name: "Jupiter", type: "Gas", price: 8000, inhabited: false, img:  },
+  { id: 3, name: "Earth", type: "Rocky", price: 0, inhabited: true, img:  }, 
+  { id: 4, name: "Saturn", type: "Gas", price: 4500, inhabited: false, img:  }
+];
+
+-If a planet is "Inhabited," show a yes; if not, show a no.
+-Show a "Book Now" button only if the planet's price is less than 5000 credits.
+-Display a "Buy Now" header at the top of the page only if a variable isSaleActive 
+is true.
+-The background color of the planet card should be #2c3e50 for "Gas" planets 
+and #a0522d for "Rocky" planets.
+-Display each planet's image using public and src.
