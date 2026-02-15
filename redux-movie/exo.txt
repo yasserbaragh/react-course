@@ -1,0 +1,3 @@
+create a redux store to handle the main changeable of the routing exercice(product, movie...)
+create 2 actions (one to remove and one to add) also it's possible to add a third action to edit
+don't forget to create initial state, reducer and actionTypes, mapStateToProps, mapDispatchToProps
